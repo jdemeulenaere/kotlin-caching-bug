@@ -1,4 +1,6 @@
-Sample app to reproduce a Kotlin compiler caching bug, reproducible on Kotlin 2.3.20 and earlier.
+Sample app to reproduce a Kotlin compiler caching
+bug ([KT-85074](https://youtrack.jetbrains.com/issue/KT-85074/Kotlin-compiler-incorrectly-caches-build-result-when-using-anonymous-classes)),
+reproducible on Kotlin 2.3.20 and earlier.
 
 To reproduce:
 
